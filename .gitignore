@@ -1,0 +1,32 @@
+# Dependências
+node_modules/
+vendor/
+
+# Ambientes e segredos
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+firebaseConfig.js
+
+# Builds e caches
+dist/
+build/
+out/
+.next/
+.expo/
+.gradle/
+*.log
+.cache/
+
+# Bancos locais
+*.sqlite
+*.sqlite3
+*.db
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
